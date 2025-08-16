@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rolo Construcciones</title>
+  <style>
+    body { margin: 0; font-family: 'Segoe UI', Tahoma, sans-serif; color: #333; }
+    header { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("https://images.unsplash.com/photo-1503387762-592deb58ef4e"); background-size: cover; background-position: center; height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; }
+    header h1 { font-size: 3em; margin: 0; color: #f1c40f; }
+    header p { font-size: 1.3em; margin-top: 10px; }
+    nav { background: #2c3e50; display: flex; justify-content: center; padding: 15px 0; position: sticky; top: 0; z-index: 1000; }
+    nav a { color: white; margin: 0 20px; text-decoration: none; font-weight: bold; transition: color 0.3s; }
+    nav a:hover { color: #f39c12; }
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+    section h2 { text-align: center; margin-bottom: 30px; color: #e67e22; font-size: 2em; }
+    .servicios, .proyectos { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background: #f9f9f9; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); padding: 20px; text-align: center; transition: transform 0.3s; }
+    .card:hover { transform: translateY(-5px); }
+    .card img { width: 100%; border-radius: 10px; margin-bottom: 15px; }
+    .contacto { background: #f1f1f1; border-radius: 10px; padding: 30px; text-align: center; }
+    .btn { display: inline-block; margin-top: 15px; background: #e67e22; color: white; padding: 12px 25px; border-radius: 30px; text-decoration: none; font-weight: bold; transition: background 0.3s; }
+    .btn:hover { background: #d35400; }
+    footer { background: #2c3e50; color: white; text-align: center; padding: 20px; margin-top: 50px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#acerca">Acerca de</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <header id="inicio">
+    <h1>Rolo Construcciones</h1>
+    <p>"Satisfacción al cliente es lo que se da"</p>
+    <a href="#contacto" class="btn">Contáctanos</a>
+  </header>
+
+  <section id="acerca">
+    <h2>Acerca de Nosotros</h2>
+    <p>En <b>Rolo Construcciones</b> contamos con amplia experiencia en el sector, ofreciendo obras seguras, modernas y adaptadas a las necesidades de cada cliente. Nuestro compromiso es brindar calidad, cumplimiento y confianza en cada proyecto.</p>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <div class="servicios">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1581090700227-4c4f50b6b3b9" alt="Construcción de Viviendas">
+        <h3>Construcción de Viviendas</h3>
+        <p>Diseño y construcción de casas seguras y modernas.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e" alt="Remodelaciones">
+        <h3>Remodelaciones</h3>
+        <p>Renovamos espacios para darles un nuevo estilo y funcionalidad.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1581092795360-4829a5f2c89d" alt="Acabados">
+        <h3>Acabados y Pintura</h3>
+        <p>Acabados de alta calidad y pintura profesional.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be" alt="Estructuras metálicas">
+        <h3>Estructuras Metálicas</h3>
+        <p>Diseño y montaje de estructuras resistentes y seguras.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyectos">
+    <h2>Proyectos Realizados</h2>
+    <div class="proyectos">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1590595906930-cd5e5f9c2e92" alt="Proyecto 1">
+        <h3>Edificio Residencial</h3>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1581093448798-5c56d1db54c9" alt="Proyecto 2">
+        <h3>Casa Moderna</h3>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Proyecto 3">
+        <h3>Oficinas Empresariales</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <p>📞 Teléfono: <b>0999999999</b></p>
+    <p>📧 Correo: <b>roloconstrucciones@gmail.com</b></p>
+    <a class="btn" href="https://wa.me/593999999999" target="_blank">💬 Escríbenos por WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Rolo Construcciones - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
